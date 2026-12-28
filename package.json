@@ -1,0 +1,7 @@
+{
+  "name": "envios",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Costo de envío de TiendaCloud",
+  "scripts": { "start": "node api/servidor.js", "test": "node --test" }
+}
